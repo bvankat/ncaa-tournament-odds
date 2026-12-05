@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T10:36:00.764504",
+  "lastUpdated": "2026-12-05T10:57:07.944973",
   "teams": {
     "duke-blue-devils": {
       "espn_id": "150",
@@ -250,12 +250,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "150",
               "team_nickname": "Duke",
               "slug": "duke-blue-devils",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-              "score": null,
+              "score": {
+                "value": 78.0,
+                "displayValue": "78"
+              },
               "gameRank": 13
             },
             {
@@ -264,7 +267,10 @@
               "team_nickname": "Harvard",
               "slug": "harvard-crimson",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
-              "score": null,
+              "score": {
+                "value": 46.0,
+                "displayValue": "46"
+              },
               "gameRank": 99
             }
           ]
@@ -10108,12 +10114,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "356",
               "team_nickname": "Illinois",
               "slug": "illinois-fighting-illini",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-              "score": null,
+              "score": {
+                "value": 90.0,
+                "displayValue": "90"
+              },
               "gameRank": 4
             },
             {
@@ -10122,7 +10131,10 @@
               "team_nickname": "UConn",
               "slug": "uconn-huskies",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-              "score": null,
+              "score": {
+                "value": 68.0,
+                "displayValue": "68"
+              },
               "gameRank": 16
             }
           ]
@@ -11776,12 +11788,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "356",
               "team_nickname": "Illinois",
               "slug": "illinois-fighting-illini",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-              "score": null,
+              "score": {
+                "value": 90.0,
+                "displayValue": "90"
+              },
               "gameRank": 4
             },
             {
@@ -11790,7 +11805,10 @@
               "team_nickname": "UConn",
               "slug": "uconn-huskies",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-              "score": null,
+              "score": {
+                "value": 68.0,
+                "displayValue": "68"
+              },
               "gameRank": 16
             }
           ]
@@ -26016,7 +26034,7 @@
           ]
         },
         {
-          "date": "2027-01-06T05:00Z",
+          "date": "2027-01-07T02:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -26064,7 +26082,7 @@
           ]
         },
         {
-          "date": "2027-01-16T05:00Z",
+          "date": "2027-01-16T23:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -43162,12 +43180,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2550",
               "team_nickname": "Seton Hall",
               "slug": "seton-hall-pirates",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
-              "score": null,
+              "score": {
+                "value": 72.0,
+                "displayValue": "72"
+              },
               "gameRank": 99
             },
             {
@@ -43176,7 +43197,10 @@
               "team_nickname": "Kansas St",
               "slug": "kansas-state-wildcats",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-              "score": null,
+              "score": {
+                "value": 57.0,
+                "displayValue": "57"
+              },
               "gameRank": 99
             }
           ]
@@ -48192,7 +48216,7 @@
           ]
         },
         {
-          "date": "2027-01-02T22:00Z",
+          "date": "2027-01-03T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -55534,12 +55558,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2272",
               "team_nickname": "High Point",
               "slug": "high-point-panthers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
-              "score": null,
+              "score": {
+                "value": 79.0,
+                "displayValue": "79"
+              },
               "gameRank": 99
             },
             {
@@ -55548,7 +55575,10 @@
               "team_nickname": "Wagner",
               "slug": "wagner-seahawks",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
-              "score": null,
+              "score": {
+                "value": 46.0,
+                "displayValue": "46"
+              },
               "gameRank": 99
             }
           ]
@@ -63802,12 +63832,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2550",
               "team_nickname": "Seton Hall",
               "slug": "seton-hall-pirates",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
-              "score": null,
+              "score": {
+                "value": 72.0,
+                "displayValue": "72"
+              },
               "gameRank": 99
             },
             {
@@ -63816,7 +63849,10 @@
               "team_nickname": "Kansas St",
               "slug": "kansas-state-wildcats",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-              "score": null,
+              "score": {
+                "value": 57.0,
+                "displayValue": "57"
+              },
               "gameRank": 99
             }
           ]
@@ -64872,7 +64908,7 @@
           ]
         },
         {
-          "date": "2027-01-13T05:00Z",
+          "date": "2027-01-14T02:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -64968,7 +65004,7 @@
           ]
         },
         {
-          "date": "2027-01-27T05:00Z",
+          "date": "2027-01-28T03:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -74742,7 +74778,7 @@
           ]
         },
         {
-          "date": "2027-01-23T05:00Z",
+          "date": "2027-01-23T21:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -76972,12 +77008,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2460",
               "team_nickname": "Northern Iowa",
               "slug": "northern-iowa-panthers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png",
-              "score": null,
+              "score": {
+                "value": 82.0,
+                "displayValue": "82"
+              },
               "gameRank": 99
             },
             {
@@ -76986,7 +77025,10 @@
               "team_nickname": "Wartburg",
               "slug": null,
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2685.png",
-              "score": null,
+              "score": {
+                "value": 62.0,
+                "displayValue": "62"
+              },
               "gameRank": 99
             }
           ]
@@ -78726,7 +78768,7 @@
           ]
         },
         {
-          "date": "2027-01-10T00:45Z",
+          "date": "2027-01-09T23:45Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -78822,7 +78864,7 @@
           ]
         },
         {
-          "date": "2027-01-23T05:00Z",
+          "date": "2027-01-23T21:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -84327,16 +84369,22 @@
               "team_nickname": "LMU",
               "slug": "loyola-marymount-lions",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
-              "score": null,
+              "score": {
+                "value": 56.0,
+                "displayValue": "56"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "62",
               "team_nickname": "Hawai'i",
               "slug": "hawaii-rainbow-warriors",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
-              "score": null,
+              "score": {
+                "value": 61.0,
+                "displayValue": "61"
+              },
               "gameRank": 99
             }
           ]
@@ -86280,7 +86328,7 @@
           ]
         },
         {
-          "date": "2027-01-30T05:00Z",
+          "date": "2027-01-30T21:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -89418,7 +89466,7 @@
           ]
         },
         {
-          "date": "2027-01-09T05:00Z",
+          "date": "2027-01-10T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -89466,7 +89514,7 @@
           ]
         },
         {
-          "date": "2027-01-16T05:00Z",
+          "date": "2027-01-17T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -92572,12 +92620,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "249",
               "team_nickname": "North Texas",
               "slug": "north-texas-mean-green",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
-              "score": null,
+              "score": {
+                "value": 76.0,
+                "displayValue": "76"
+              },
               "gameRank": 99
             },
             {
@@ -92586,7 +92637,10 @@
               "team_nickname": "Bradley",
               "slug": "bradley-braves",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
-              "score": null,
+              "score": {
+                "value": 49.0,
+                "displayValue": "49"
+              },
               "gameRank": 99
             }
           ]
@@ -93346,12 +93400,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "249",
               "team_nickname": "North Texas",
               "slug": "north-texas-mean-green",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
-              "score": null,
+              "score": {
+                "value": 76.0,
+                "displayValue": "76"
+              },
               "gameRank": 99
             },
             {
@@ -93360,7 +93417,10 @@
               "team_nickname": "Bradley",
               "slug": "bradley-braves",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
-              "score": null,
+              "score": {
+                "value": 49.0,
+                "displayValue": "49"
+              },
               "gameRank": 99
             }
           ]
@@ -93390,7 +93450,7 @@
           ]
         },
         {
-          "date": "2026-12-13T22:30Z",
+          "date": "2026-12-13T21:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -101016,7 +101076,7 @@
           ]
         },
         {
-          "date": "2027-01-30T20:00Z",
+          "date": "2027-01-30T19:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -102624,7 +102684,7 @@
           ]
         },
         {
-          "date": "2027-01-21T05:00Z",
+          "date": "2027-01-22T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -105126,7 +105186,7 @@
           ]
         },
         {
-          "date": "2027-01-22T01:00Z",
+          "date": "2027-01-22T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -105954,7 +106014,7 @@
           ]
         },
         {
-          "date": "2027-01-24T00:00Z",
+          "date": "2027-01-23T23:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -106704,7 +106764,7 @@
           ]
         },
         {
-          "date": "2027-01-22T03:00Z",
+          "date": "2027-01-22T02:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -108921,16 +108981,22 @@
               "team_nickname": "LMU",
               "slug": "loyola-marymount-lions",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
-              "score": null,
+              "score": {
+                "value": 56.0,
+                "displayValue": "56"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "62",
               "team_nickname": "Hawai'i",
               "slug": "hawaii-rainbow-warriors",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
-              "score": null,
+              "score": {
+                "value": 61.0,
+                "displayValue": "61"
+              },
               "gameRank": 99
             }
           ]
@@ -110004,7 +110070,7 @@
           ]
         },
         {
-          "date": "2027-01-13T05:00Z",
+          "date": "2027-01-13T23:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -110856,7 +110922,7 @@
           ]
         },
         {
-          "date": "2027-01-21T05:00Z",
+          "date": "2027-01-22T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -110880,7 +110946,7 @@
           ]
         },
         {
-          "date": "2027-01-24T05:00Z",
+          "date": "2027-01-24T20:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -113117,19 +113183,19 @@
           "competitors": [
             {
               "winner": false,
-              "team_id": "265",
-              "team_nickname": "Washington St",
-              "slug": "washington-state-cougars",
-              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+              "team_id": "2547",
+              "team_nickname": "Seattle U",
+              "slug": "seattle-u-redhawks",
+              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
               "score": null,
               "gameRank": 99
             },
             {
               "winner": false,
-              "team_id": "2547",
-              "team_nickname": "Seattle U",
-              "slug": "seattle-u-redhawks",
-              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
+              "team_id": "265",
+              "team_nickname": "Washington St",
+              "slug": "washington-state-cougars",
+              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
               "score": null,
               "gameRank": 99
             }
@@ -113232,7 +113298,7 @@
           ]
         },
         {
-          "date": "2027-01-09T05:00Z",
+          "date": "2027-01-10T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -114036,7 +114102,7 @@
           ]
         },
         {
-          "date": "2027-01-08T05:00Z",
+          "date": "2027-01-09T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -114108,7 +114174,7 @@
           ]
         },
         {
-          "date": "2027-01-21T05:00Z",
+          "date": "2027-01-22T00:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -114132,7 +114198,7 @@
           ]
         },
         {
-          "date": "2027-01-24T05:00Z",
+          "date": "2027-01-24T20:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -114180,7 +114246,7 @@
           ]
         },
         {
-          "date": "2027-01-30T05:00Z",
+          "date": "2027-01-30T21:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -117124,12 +117190,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "242",
               "team_nickname": "Rice",
               "slug": "rice-owls",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
-              "score": null,
+              "score": {
+                "value": 79.0,
+                "displayValue": "79"
+              },
               "gameRank": 99
             },
             {
@@ -117138,7 +117207,10 @@
               "team_nickname": "Sam Houston",
               "slug": "sam-houston-bearkats",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
-              "score": null,
+              "score": {
+                "value": 71.0,
+                "displayValue": "71"
+              },
               "gameRank": 99
             }
           ]
@@ -121308,7 +121380,7 @@
           ]
         },
         {
-          "date": "2027-01-12T05:00Z",
+          "date": "2027-01-13T00:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -121380,7 +121452,7 @@
           ]
         },
         {
-          "date": "2027-01-21T05:00Z",
+          "date": "2027-01-22T00:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -123048,7 +123120,7 @@
           ]
         },
         {
-          "date": "2027-01-17T17:00Z",
+          "date": "2027-01-17T19:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -129436,12 +129508,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "242",
               "team_nickname": "Rice",
               "slug": "rice-owls",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
-              "score": null,
+              "score": {
+                "value": 79.0,
+                "displayValue": "79"
+              },
               "gameRank": 99
             },
             {
@@ -129450,7 +129525,10 @@
               "team_nickname": "Sam Houston",
               "slug": "sam-houston-bearkats",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
-              "score": null,
+              "score": {
+                "value": 71.0,
+                "displayValue": "71"
+              },
               "gameRank": 99
             }
           ]
@@ -130368,7 +130446,7 @@
           ]
         },
         {
-          "date": "2026-12-13T22:30Z",
+          "date": "2026-12-13T21:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -132688,12 +132766,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "314",
               "team_nickname": "Iona",
               "slug": "iona-gaels",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
-              "score": null,
+              "score": {
+                "value": 86.0,
+                "displayValue": "86"
+              },
               "gameRank": 99
             },
             {
@@ -132702,7 +132783,10 @@
               "team_nickname": "Quinnipiac",
               "slug": "quinnipiac-bobcats",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
-              "score": null,
+              "score": {
+                "value": 82.0,
+                "displayValue": "82"
+              },
               "gameRank": 99
             }
           ]
@@ -134472,7 +134556,7 @@
           ]
         },
         {
-          "date": "2027-01-02T19:00Z",
+          "date": "2027-01-02T18:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -135190,12 +135274,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2450",
               "team_nickname": "Norfolk St",
               "slug": "norfolk-state-spartans",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
-              "score": null,
+              "score": {
+                "value": 70.0,
+                "displayValue": "70"
+              },
               "gameRank": 99
             },
             {
@@ -135204,7 +135291,10 @@
               "team_nickname": "Florida A&M",
               "slug": "florida-am-rattlers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
-              "score": null,
+              "score": {
+                "value": 59.0,
+                "displayValue": "59"
+              },
               "gameRank": 99
             }
           ]
@@ -140086,12 +140176,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "314",
               "team_nickname": "Iona",
               "slug": "iona-gaels",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
-              "score": null,
+              "score": {
+                "value": 86.0,
+                "displayValue": "86"
+              },
               "gameRank": 99
             },
             {
@@ -140100,7 +140193,10 @@
               "team_nickname": "Quinnipiac",
               "slug": "quinnipiac-bobcats",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
-              "score": null,
+              "score": {
+                "value": 82.0,
+                "displayValue": "82"
+              },
               "gameRank": 99
             }
           ]
@@ -141120,7 +141216,7 @@
           ]
         },
         {
-          "date": "2027-01-13T23:00Z",
+          "date": "2027-01-14T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -141168,7 +141264,7 @@
           ]
         },
         {
-          "date": "2027-01-18T23:30Z",
+          "date": "2027-01-19T00:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -141741,16 +141837,22 @@
               "team_nickname": "New Haven",
               "slug": "new-haven-chargers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
-              "score": null,
+              "score": {
+                "value": 64.0,
+                "displayValue": "64"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "171",
               "team_nickname": "Columbia",
               "slug": "columbia-lions",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
-              "score": null,
+              "score": {
+                "value": 79.0,
+                "displayValue": "79"
+              },
               "gameRank": 99
             }
           ]
@@ -142020,7 +142122,7 @@
           ]
         },
         {
-          "date": "2027-01-30T23:00Z",
+          "date": "2027-01-31T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -146754,7 +146856,7 @@
           ]
         },
         {
-          "date": "2027-01-05T00:00Z",
+          "date": "2027-01-04T23:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -146898,7 +147000,7 @@
           ]
         },
         {
-          "date": "2027-01-30T23:00Z",
+          "date": "2027-01-31T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -148398,7 +148500,7 @@
           ]
         },
         {
-          "date": "2027-01-17T17:00Z",
+          "date": "2027-01-17T19:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -153372,7 +153474,7 @@
           ]
         },
         {
-          "date": "2027-01-13T23:00Z",
+          "date": "2027-01-14T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -155010,7 +155112,7 @@
           ]
         },
         {
-          "date": "2027-01-22T03:00Z",
+          "date": "2027-01-22T02:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -155034,7 +155136,7 @@
           ]
         },
         {
-          "date": "2027-01-24T01:00Z",
+          "date": "2027-01-24T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -158842,12 +158944,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2350",
               "team_nickname": "Loyola Chicago",
               "slug": "loyola-chicago-ramblers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
-              "score": null,
+              "score": {
+                "value": 86.0,
+                "displayValue": "86"
+              },
               "gameRank": 99
             },
             {
@@ -158856,7 +158961,10 @@
               "team_nickname": "Augustana (IL)",
               "slug": null,
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2042.png",
-              "score": null,
+              "score": {
+                "value": 46.0,
+                "displayValue": "46"
+              },
               "gameRank": 99
             }
           ]
@@ -164696,8 +164804,8 @@
             },
             {
               "winner": false,
-              "team_id": "3166",
-              "team_nickname": "Arlington Bapt",
+              "team_id": "2027",
+              "team_nickname": "Ark Baptist",
               "slug": null,
               "logo": null,
               "score": null,
@@ -171540,7 +171648,7 @@
           ]
         },
         {
-          "date": "2027-01-22T01:00Z",
+          "date": "2027-01-22T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -173788,12 +173896,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "150",
               "team_nickname": "Duke",
               "slug": "duke-blue-devils",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-              "score": null,
+              "score": {
+                "value": 78.0,
+                "displayValue": "78"
+              },
               "gameRank": 13
             },
             {
@@ -173802,7 +173913,10 @@
               "team_nickname": "Harvard",
               "slug": "harvard-crimson",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
-              "score": null,
+              "score": {
+                "value": 46.0,
+                "displayValue": "46"
+              },
               "gameRank": 99
             }
           ]
@@ -174441,16 +174555,22 @@
               "team_nickname": "Marist",
               "slug": "marist-red-foxes",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
-              "score": null,
+              "score": {
+                "value": 54.0,
+                "displayValue": "54"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2529",
               "team_nickname": "Sacred Heart",
               "slug": "sacred-heart-pioneers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
-              "score": null,
+              "score": {
+                "value": 63.0,
+                "displayValue": "63"
+              },
               "gameRank": 99
             }
           ]
@@ -176195,19 +176315,19 @@
           "competitors": [
             {
               "winner": false,
-              "team_id": "265",
-              "team_nickname": "Washington St",
-              "slug": "washington-state-cougars",
-              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+              "team_id": "2547",
+              "team_nickname": "Seattle U",
+              "slug": "seattle-u-redhawks",
+              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
               "score": null,
               "gameRank": 99
             },
             {
               "winner": false,
-              "team_id": "2547",
-              "team_nickname": "Seattle U",
-              "slug": "seattle-u-redhawks",
-              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
+              "team_id": "265",
+              "team_nickname": "Washington St",
+              "slug": "washington-state-cougars",
+              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
               "score": null,
               "gameRank": 99
             }
@@ -177852,7 +177972,7 @@
           ]
         },
         {
-          "date": "2027-01-02T22:00Z",
+          "date": "2027-01-03T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -181332,7 +181452,7 @@
           ]
         },
         {
-          "date": "2027-01-22T05:00Z",
+          "date": "2027-01-23T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -182844,7 +182964,7 @@
           ]
         },
         {
-          "date": "2027-01-08T05:00Z",
+          "date": "2027-01-09T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -182868,7 +182988,7 @@
           ]
         },
         {
-          "date": "2027-01-12T05:00Z",
+          "date": "2027-01-13T00:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -182940,7 +183060,7 @@
           ]
         },
         {
-          "date": "2027-01-21T05:00Z",
+          "date": "2027-01-22T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -185382,7 +185502,7 @@
           ]
         },
         {
-          "date": "2027-01-13T05:00Z",
+          "date": "2027-01-13T23:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -186120,7 +186240,7 @@
           ]
         },
         {
-          "date": "2027-01-10T00:45Z",
+          "date": "2027-01-09T23:45Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -186948,7 +187068,7 @@
           ]
         },
         {
-          "date": "2027-01-09T05:00Z",
+          "date": "2027-01-09T21:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -186972,7 +187092,7 @@
           ]
         },
         {
-          "date": "2027-01-13T05:00Z",
+          "date": "2027-01-14T02:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -190750,12 +190870,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2634",
               "team_nickname": "Tennessee St",
               "slug": "tennessee-state-tigers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
-              "score": null,
+              "score": {
+                "value": 64.0,
+                "displayValue": "64"
+              },
               "gameRank": 99
             },
             {
@@ -190764,7 +190887,10 @@
               "team_nickname": "Grambling",
               "slug": "grambling-tigers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-              "score": null,
+              "score": {
+                "value": 56.0,
+                "displayValue": "56"
+              },
               "gameRank": 99
             }
           ]
@@ -195870,7 +195996,7 @@
           ]
         },
         {
-          "date": "2027-01-16T05:00Z",
+          "date": "2027-01-16T23:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -199902,7 +200028,7 @@
           ]
         },
         {
-          "date": "2027-01-16T05:00Z",
+          "date": "2027-01-17T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -199950,7 +200076,7 @@
           ]
         },
         {
-          "date": "2027-01-21T05:00Z",
+          "date": "2027-01-22T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -200464,12 +200590,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2561",
               "team_nickname": "Siena",
               "slug": "siena-saints",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
-              "score": null,
+              "score": {
+                "value": 78.0,
+                "displayValue": "78"
+              },
               "gameRank": 99
             },
             {
@@ -200478,7 +200607,10 @@
               "team_nickname": "Merrimack",
               "slug": "merrimack-warriors",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
-              "score": null,
+              "score": {
+                "value": 75.0,
+                "displayValue": "75"
+              },
               "gameRank": 99
             }
           ]
@@ -204598,12 +204730,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2217",
               "team_nickname": "Fairfield",
               "slug": "fairfield-stags",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
-              "score": null,
+              "score": {
+                "value": 81.0,
+                "displayValue": "81"
+              },
               "gameRank": 99
             },
             {
@@ -204612,7 +204747,10 @@
               "team_nickname": "Manhattan",
               "slug": "manhattan-jaspers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
-              "score": null,
+              "score": {
+                "value": 70.0,
+                "displayValue": "70"
+              },
               "gameRank": 99
             }
           ]
@@ -205396,12 +205534,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2561",
               "team_nickname": "Siena",
               "slug": "siena-saints",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
-              "score": null,
+              "score": {
+                "value": 78.0,
+                "displayValue": "78"
+              },
               "gameRank": 99
             },
             {
@@ -205410,7 +205551,10 @@
               "team_nickname": "Merrimack",
               "slug": "merrimack-warriors",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
-              "score": null,
+              "score": {
+                "value": 75.0,
+                "displayValue": "75"
+              },
               "gameRank": 99
             }
           ]
@@ -207144,7 +207288,7 @@
           ]
         },
         {
-          "date": "2027-01-05T00:00Z",
+          "date": "2027-01-04T23:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -207705,16 +207849,22 @@
               "team_nickname": "Marist",
               "slug": "marist-red-foxes",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
-              "score": null,
+              "score": {
+                "value": 54.0,
+                "displayValue": "54"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2529",
               "team_nickname": "Sacred Heart",
               "slug": "sacred-heart-pioneers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
-              "score": null,
+              "score": {
+                "value": 63.0,
+                "displayValue": "63"
+              },
               "gameRank": 99
             }
           ]
@@ -208782,7 +208932,7 @@
           ]
         },
         {
-          "date": "2027-01-22T03:00Z",
+          "date": "2027-01-22T02:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -218616,7 +218766,7 @@
           ]
         },
         {
-          "date": "2027-01-06T05:00Z",
+          "date": "2027-01-07T02:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -218640,7 +218790,7 @@
           ]
         },
         {
-          "date": "2027-01-09T05:00Z",
+          "date": "2027-01-10T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -222586,12 +222736,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "161",
               "team_nickname": "FDU",
               "slug": "fairleigh-dickinson-knights",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
-              "score": null,
+              "score": {
+                "value": 78.0,
+                "displayValue": "78"
+              },
               "gameRank": 99
             },
             {
@@ -222600,7 +222753,10 @@
               "team_nickname": "Lafayette",
               "slug": "lafayette-leopards",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
-              "score": null,
+              "score": {
+                "value": 74.0,
+                "displayValue": "74"
+              },
               "gameRank": 99
             }
           ]
@@ -224218,12 +224374,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2217",
               "team_nickname": "Fairfield",
               "slug": "fairfield-stags",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
-              "score": null,
+              "score": {
+                "value": 81.0,
+                "displayValue": "81"
+              },
               "gameRank": 99
             },
             {
@@ -224232,7 +224391,10 @@
               "team_nickname": "Manhattan",
               "slug": "manhattan-jaspers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
-              "score": null,
+              "score": {
+                "value": 70.0,
+                "displayValue": "70"
+              },
               "gameRank": 99
             }
           ]
@@ -227718,7 +227880,7 @@
           ]
         },
         {
-          "date": "2027-01-22T03:00Z",
+          "date": "2027-01-22T02:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -227742,7 +227904,7 @@
           ]
         },
         {
-          "date": "2027-01-24T01:00Z",
+          "date": "2027-01-24T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -234004,12 +234166,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2634",
               "team_nickname": "Tennessee St",
               "slug": "tennessee-state-tigers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
-              "score": null,
+              "score": {
+                "value": 64.0,
+                "displayValue": "64"
+              },
               "gameRank": 99
             },
             {
@@ -234018,7 +234183,10 @@
               "team_nickname": "Grambling",
               "slug": "grambling-tigers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-              "score": null,
+              "score": {
+                "value": 56.0,
+                "displayValue": "56"
+              },
               "gameRank": 99
             }
           ]
@@ -235824,7 +235992,7 @@
           ]
         },
         {
-          "date": "2027-01-09T05:00Z",
+          "date": "2027-01-10T01:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -236499,16 +236667,22 @@
               "team_nickname": "Bryant",
               "slug": "bryant-bulldogs",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
-              "score": null,
+              "score": {
+                "value": 64.0,
+                "displayValue": "64"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "225",
               "team_nickname": "Brown",
               "slug": "brown-bears",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
-              "score": null,
+              "score": {
+                "value": 67.0,
+                "displayValue": "67"
+              },
               "gameRank": 99
             }
           ]
@@ -237994,12 +238168,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "315",
               "team_nickname": "Niagara",
               "slug": "niagara-purple-eagles",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
-              "score": null,
+              "score": {
+                "value": 71.0,
+                "displayValue": "71"
+              },
               "gameRank": 99
             },
             {
@@ -238008,7 +238185,10 @@
               "team_nickname": "Mount St Marys",
               "slug": "mount-st-marys-mountaineers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
-              "score": null,
+              "score": {
+                "value": 64.0,
+                "displayValue": "64"
+              },
               "gameRank": 99
             }
           ]
@@ -242358,7 +242538,7 @@
           ]
         },
         {
-          "date": "2027-01-24T00:00Z",
+          "date": "2027-01-23T23:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -242406,7 +242586,7 @@
           ]
         },
         {
-          "date": "2027-01-30T20:00Z",
+          "date": "2027-01-30T19:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -249774,7 +249954,7 @@
           ]
         },
         {
-          "date": "2027-01-22T05:00Z",
+          "date": "2027-01-23T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -258429,16 +258609,22 @@
               "team_nickname": "New Haven",
               "slug": "new-haven-chargers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
-              "score": null,
+              "score": {
+                "value": 64.0,
+                "displayValue": "64"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "171",
               "team_nickname": "Columbia",
               "slug": "columbia-lions",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
-              "score": null,
+              "score": {
+                "value": 79.0,
+                "displayValue": "79"
+              },
               "gameRank": 99
             }
           ]
@@ -263254,12 +263440,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2504",
               "team_nickname": "Prairie View",
               "slug": "prairie-view-am-panthers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
-              "score": null,
+              "score": {
+                "value": 87.0,
+                "displayValue": "87"
+              },
               "gameRank": 99
             },
             {
@@ -263268,7 +263457,10 @@
               "team_nickname": "Jarvis Chrstn",
               "slug": null,
               "logo": null,
-              "score": null,
+              "score": {
+                "value": 38.0,
+                "displayValue": "38"
+              },
               "gameRank": 99
             }
           ]
@@ -265660,12 +265852,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2272",
               "team_nickname": "High Point",
               "slug": "high-point-panthers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
-              "score": null,
+              "score": {
+                "value": 79.0,
+                "displayValue": "79"
+              },
               "gameRank": 99
             },
             {
@@ -265674,7 +265869,10 @@
               "team_nickname": "Wagner",
               "slug": "wagner-seahawks",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
-              "score": null,
+              "score": {
+                "value": 46.0,
+                "displayValue": "46"
+              },
               "gameRank": 99
             }
           ]
@@ -266475,16 +266673,22 @@
               "team_nickname": "Bryant",
               "slug": "bryant-bulldogs",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
-              "score": null,
+              "score": {
+                "value": 64.0,
+                "displayValue": "64"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "225",
               "team_nickname": "Brown",
               "slug": "brown-bears",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
-              "score": null,
+              "score": {
+                "value": 67.0,
+                "displayValue": "67"
+              },
               "gameRank": 99
             }
           ]
@@ -268102,12 +268306,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "161",
               "team_nickname": "FDU",
               "slug": "fairleigh-dickinson-knights",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
-              "score": null,
+              "score": {
+                "value": 78.0,
+                "displayValue": "78"
+              },
               "gameRank": 99
             },
             {
@@ -268116,7 +268323,10 @@
               "team_nickname": "Lafayette",
               "slug": "lafayette-leopards",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
-              "score": null,
+              "score": {
+                "value": 74.0,
+                "displayValue": "74"
+              },
               "gameRank": 99
             }
           ]
@@ -269946,7 +270156,7 @@
           ]
         },
         {
-          "date": "2027-01-18T23:30Z",
+          "date": "2027-01-19T00:30Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -270732,7 +270942,7 @@
           ]
         },
         {
-          "date": "2027-01-09T05:00Z",
+          "date": "2027-01-09T21:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -270852,7 +271062,7 @@
           ]
         },
         {
-          "date": "2027-01-27T05:00Z",
+          "date": "2027-01-28T03:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -271318,12 +271528,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2450",
               "team_nickname": "Norfolk St",
               "slug": "norfolk-state-spartans",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
-              "score": null,
+              "score": {
+                "value": 70.0,
+                "displayValue": "70"
+              },
               "gameRank": 99
             },
             {
@@ -271332,7 +271545,10 @@
               "team_nickname": "Florida A&M",
               "slug": "florida-am-rattlers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
-              "score": null,
+              "score": {
+                "value": 59.0,
+                "displayValue": "59"
+              },
               "gameRank": 99
             }
           ]
@@ -273084,7 +273300,7 @@
           ]
         },
         {
-          "date": "2026-12-10T23:30Z",
+          "date": "2026-12-11T00:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -280734,7 +280950,7 @@
           ]
         },
         {
-          "date": "2027-01-23T18:00Z",
+          "date": "2027-01-23T19:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -282094,12 +282310,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "315",
               "team_nickname": "Niagara",
               "slug": "niagara-purple-eagles",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
-              "score": null,
+              "score": {
+                "value": 71.0,
+                "displayValue": "71"
+              },
               "gameRank": 99
             },
             {
@@ -282108,7 +282327,10 @@
               "team_nickname": "Mount St Marys",
               "slug": "mount-st-marys-mountaineers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
-              "score": null,
+              "score": {
+                "value": 64.0,
+                "displayValue": "64"
+              },
               "gameRank": 99
             }
           ]
@@ -283761,16 +283983,22 @@
               "team_nickname": "Canisius",
               "slug": "canisius-golden-griffins",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
-              "score": null,
+              "score": {
+                "value": 59.0,
+                "displayValue": "59"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2520",
               "team_nickname": "Rider",
               "slug": "rider-broncs",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
-              "score": null,
+              "score": {
+                "value": 70.0,
+                "displayValue": "70"
+              },
               "gameRank": 99
             }
           ]
@@ -289521,16 +289749,22 @@
               "team_nickname": "Canisius",
               "slug": "canisius-golden-griffins",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
-              "score": null,
+              "score": {
+                "value": 59.0,
+                "displayValue": "59"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "2520",
               "team_nickname": "Rider",
               "slug": "rider-broncs",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
-              "score": null,
+              "score": {
+                "value": 70.0,
+                "displayValue": "70"
+              },
               "gameRank": 99
             }
           ]
@@ -298554,7 +298788,7 @@
           ]
         },
         {
-          "date": "2027-01-02T19:00Z",
+          "date": "2027-01-02T18:00Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -298674,7 +298908,7 @@
           ]
         },
         {
-          "date": "2027-01-23T18:00Z",
+          "date": "2027-01-23T19:00Z",
           "seasontype": 2,
           "competitors": [
             {
