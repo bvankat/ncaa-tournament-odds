@@ -1,210 +1,15 @@
 {
-  "lastUpdated": "2026-12-07T09:12:53.753549",
+  "lastUpdated": "2026-12-08T08:32:30.806977",
   "biggestRisers": [
     {
-      "espnId": "269",
-      "slug": "marquette-golden-eagles",
-      "displayName": "Marquette Golden Eagles",
-      "shortName": "Marquette",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
-      "currentOdds": 52.93178,
-      "previousOdds": 20.74703,
-      "change": 32.18475000000001
-    },
-    {
-      "espnId": "66",
-      "slug": "iowa-state-cyclones",
-      "displayName": "Iowa State Cyclones",
-      "shortName": "Iowa State",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
-      "currentOdds": 93.16917,
-      "previousOdds": 66.57049,
-      "change": 26.598679999999987
-    },
-    {
-      "espnId": "21",
-      "slug": "san-diego-state-aztecs",
-      "displayName": "San Diego State Aztecs",
-      "shortName": "San Diego St",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-      "currentOdds": 76.6997,
-      "previousOdds": 51.67649,
-      "change": 25.023210000000006
-    },
-    {
-      "espnId": "52",
-      "slug": "florida-state-seminoles",
-      "displayName": "Florida State Seminoles",
-      "shortName": "Florida St",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
-      "currentOdds": 50.00522,
-      "previousOdds": 25.18969,
-      "change": 24.815530000000003
-    }
-  ],
-  "biggestFallers": [
-    {
-      "espnId": "305",
-      "slug": "depaul-blue-demons",
-      "displayName": "DePaul Blue Demons",
-      "shortName": "DePaul",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
-      "currentOdds": 47.70798,
-      "previousOdds": 81.51779,
-      "change": -33.809810000000006
-    },
-    {
-      "espnId": "2507",
-      "slug": "providence-friars",
-      "displayName": "Providence Friars",
-      "shortName": "Providence",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
-      "currentOdds": 3.5,
-      "previousOdds": 34.06974,
-      "change": -30.569740000000003
-    },
-    {
-      "espnId": "87",
-      "slug": "notre-dame-fighting-irish",
-      "displayName": "Notre Dame Fighting Irish",
-      "shortName": "Notre Dame",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-      "currentOdds": 56.13919,
-      "previousOdds": 71.83857,
-      "change": -15.699380000000005
-    },
-    {
-      "espnId": "2752",
-      "slug": "xavier-musketeers",
-      "displayName": "Xavier Musketeers",
-      "shortName": "Xavier",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
-      "currentOdds": 59.50168,
-      "previousOdds": 70.81284,
-      "change": -11.311159999999994
-    }
-  ],
-  "bubbleTeams": [
-    {
-      "espnId": "305",
-      "slug": "depaul-blue-demons",
-      "displayName": "DePaul Blue Demons",
-      "shortName": "DePaul",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
-      "currentOdds": 47.70798,
-      "previousOdds": 81.51779,
-      "change": -33.809810000000006,
-      "distanceFrom50": 2.707979999999999
-    },
-    {
-      "espnId": "96",
-      "slug": "kentucky-wildcats",
-      "displayName": "Kentucky Wildcats",
-      "shortName": "Kentucky",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-      "currentOdds": 47.81227,
-      "previousOdds": 42.0616,
-      "change": 5.7506699999999995,
-      "distanceFrom50": 2.812269999999998
-    },
-    {
-      "espnId": "61",
-      "slug": "georgia-bulldogs",
-      "displayName": "Georgia Bulldogs",
-      "shortName": "Georgia",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-      "currentOdds": 48.856,
-      "previousOdds": 46.97861,
-      "change": 1.8773899999999983,
-      "distanceFrom50": 3.8560000000000016
-    },
-    {
-      "espnId": "2670",
-      "slug": "vcu-rams",
-      "displayName": "VCU Rams",
-      "shortName": "VCU",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
-      "currentOdds": 49.06489,
-      "previousOdds": 51.5721,
-      "change": -2.5072100000000006,
-      "distanceFrom50": 4.064889999999998
-    },
-    {
-      "espnId": "52",
-      "slug": "florida-state-seminoles",
-      "displayName": "Florida State Seminoles",
-      "shortName": "Florida St",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
-      "currentOdds": 50.00522,
-      "previousOdds": 25.18969,
-      "change": 24.815530000000003,
-      "distanceFrom50": 5.005220000000001
-    },
-    {
-      "espnId": "269",
-      "slug": "marquette-golden-eagles",
-      "displayName": "Marquette Golden Eagles",
-      "shortName": "Marquette",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
-      "currentOdds": 52.93178,
-      "previousOdds": 20.74703,
-      "change": 32.18475000000001,
-      "distanceFrom50": 7.931780000000003
-    },
-    {
-      "espnId": "222",
-      "slug": "villanova-wildcats",
-      "displayName": "Villanova Wildcats",
-      "shortName": "Villanova",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
-      "currentOdds": 36.12821,
-      "previousOdds": 27.29367,
-      "change": 8.834540000000004,
-      "distanceFrom50": 8.871789999999997
-    },
-    {
-      "espnId": "87",
-      "slug": "notre-dame-fighting-irish",
-      "displayName": "Notre Dame Fighting Irish",
-      "shortName": "Notre Dame",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-      "currentOdds": 56.13919,
-      "previousOdds": 71.83857,
-      "change": -15.699380000000005,
-      "distanceFrom50": 11.13919
-    },
-    {
-      "espnId": "142",
-      "slug": "missouri-tigers",
-      "displayName": "Missouri Tigers",
-      "shortName": "Missouri",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-      "currentOdds": 57.39187,
-      "previousOdds": 62.56812,
-      "change": -5.176250000000003,
-      "distanceFrom50": 12.391869999999997
-    },
-    {
-      "espnId": "326",
-      "slug": "texas-state-bobcats",
-      "displayName": "Texas State Bobcats",
-      "shortName": "Texas St",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-      "currentOdds": 30.92607,
-      "previousOdds": 29.20586,
-      "change": 1.720209999999998,
-      "distanceFrom50": 14.07393
-    },
-    {
-      "espnId": "2752",
-      "slug": "xavier-musketeers",
-      "displayName": "Xavier Musketeers",
-      "shortName": "Xavier",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
-      "currentOdds": 59.50168,
-      "previousOdds": 70.81284,
-      "change": -11.311159999999994,
-      "distanceFrom50": 14.50168
+      "espnId": "152",
+      "slug": "nc-state-wolfpack",
+      "displayName": "NC State Wolfpack",
+      "shortName": "NC State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+      "currentOdds": 69.45329,
+      "previousOdds": 23.61504,
+      "change": 45.838249999999995
     },
     {
       "espnId": "2579",
@@ -212,43 +17,238 @@
       "displayName": "South Carolina Gamecocks",
       "shortName": "South Carolina",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-      "currentOdds": 27.44418,
-      "previousOdds": 31.64927,
-      "change": -4.205090000000002,
-      "distanceFrom50": 17.55582
+      "currentOdds": 65.4938,
+      "previousOdds": 27.44418,
+      "change": 38.04961999999999
     },
     {
-      "espnId": "235",
-      "slug": "memphis-tigers",
-      "displayName": "Memphis Tigers",
-      "shortName": "Memphis",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-      "currentOdds": 63.65202,
-      "previousOdds": 74.46386,
-      "change": -10.811839999999997,
-      "distanceFrom50": 18.65202
+      "espnId": "204",
+      "slug": "oregon-state-beavers",
+      "displayName": "Oregon State Beavers",
+      "shortName": "Oregon St",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+      "currentOdds": 52.84479,
+      "previousOdds": 19.1905,
+      "change": 33.65429
     },
     {
-      "espnId": "259",
-      "slug": "virginia-tech-hokies",
-      "displayName": "Virginia Tech Hokies",
-      "shortName": "Virginia Tech",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-      "currentOdds": 66.12715,
-      "previousOdds": 68.42686,
-      "change": -2.2997100000000046,
-      "distanceFrom50": 21.12715
+      "espnId": "326",
+      "slug": "texas-state-bobcats",
+      "displayName": "Texas State Bobcats",
+      "shortName": "Texas St",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+      "currentOdds": 63.62636,
+      "previousOdds": 30.92607,
+      "change": 32.700289999999995
+    }
+  ],
+  "biggestFallers": [
+    {
+      "espnId": "194",
+      "slug": "ohio-state-buckeyes",
+      "displayName": "Ohio State Buckeyes",
+      "shortName": "Ohio State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+      "currentOdds": 30.68263,
+      "previousOdds": 86.62901,
+      "change": -55.94637999999999
     },
     {
-      "espnId": "152",
-      "slug": "nc-state-wolfpack",
-      "displayName": "NC State Wolfpack",
-      "shortName": "NC State",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-      "currentOdds": 23.61504,
-      "previousOdds": 14.27095,
-      "change": 9.344090000000001,
-      "distanceFrom50": 21.38496
+      "espnId": "130",
+      "slug": "michigan-wolverines",
+      "displayName": "Michigan Wolverines",
+      "shortName": "Michigan",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+      "currentOdds": 46.23548,
+      "previousOdds": 84.01791,
+      "change": -37.78243
+    },
+    {
+      "espnId": "333",
+      "slug": "alabama-crimson-tide",
+      "displayName": "Alabama Crimson Tide",
+      "shortName": "Alabama",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+      "currentOdds": 46.19663,
+      "previousOdds": 80.42319,
+      "change": -34.226560000000006
+    },
+    {
+      "espnId": "2670",
+      "slug": "vcu-rams",
+      "displayName": "VCU Rams",
+      "shortName": "VCU",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
+      "currentOdds": 18.62519,
+      "previousOdds": 49.06489,
+      "change": -30.4397
+    }
+  ],
+  "bubbleTeams": [
+    {
+      "espnId": "52",
+      "slug": "florida-state-seminoles",
+      "displayName": "Florida State Seminoles",
+      "shortName": "Florida St",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+      "currentOdds": 44.88805,
+      "previousOdds": 50.00522,
+      "change": -5.1171700000000016,
+      "distanceFrom50": 0.11195000000000022
+    },
+    {
+      "espnId": "333",
+      "slug": "alabama-crimson-tide",
+      "displayName": "Alabama Crimson Tide",
+      "shortName": "Alabama",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+      "currentOdds": 46.19663,
+      "previousOdds": 80.42319,
+      "change": -34.226560000000006,
+      "distanceFrom50": 1.196629999999999
+    },
+    {
+      "espnId": "130",
+      "slug": "michigan-wolverines",
+      "displayName": "Michigan Wolverines",
+      "shortName": "Michigan",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+      "currentOdds": 46.23548,
+      "previousOdds": 84.01791,
+      "change": -37.78243,
+      "distanceFrom50": 1.2354800000000026
+    },
+    {
+      "espnId": "305",
+      "slug": "depaul-blue-demons",
+      "displayName": "DePaul Blue Demons",
+      "shortName": "DePaul",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
+      "currentOdds": 41.83135,
+      "previousOdds": 47.70798,
+      "change": -5.876629999999999,
+      "distanceFrom50": 3.1686499999999995
+    },
+    {
+      "espnId": "142",
+      "slug": "missouri-tigers",
+      "displayName": "Missouri Tigers",
+      "shortName": "Missouri",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+      "currentOdds": 41.73216,
+      "previousOdds": 57.39187,
+      "change": -15.659709999999997,
+      "distanceFrom50": 3.2678399999999996
+    },
+    {
+      "espnId": "2752",
+      "slug": "xavier-musketeers",
+      "displayName": "Xavier Musketeers",
+      "shortName": "Xavier",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
+      "currentOdds": 40.45517,
+      "previousOdds": 59.50168,
+      "change": -19.046509999999998,
+      "distanceFrom50": 4.5448299999999975
+    },
+    {
+      "espnId": "2253",
+      "slug": "grand-canyon-lopes",
+      "displayName": "Grand Canyon Lopes",
+      "shortName": "Grand Canyon",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
+      "currentOdds": 52.07243,
+      "previousOdds": 78.7256,
+      "change": -26.653170000000003,
+      "distanceFrom50": 7.072429999999997
+    },
+    {
+      "espnId": "204",
+      "slug": "oregon-state-beavers",
+      "displayName": "Oregon State Beavers",
+      "shortName": "Oregon St",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+      "currentOdds": 52.84479,
+      "previousOdds": 19.1905,
+      "change": 33.65429,
+      "distanceFrom50": 7.844790000000003
+    },
+    {
+      "espnId": "93",
+      "slug": "murray-state-racers",
+      "displayName": "Murray State Racers",
+      "shortName": "Murray St",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+      "currentOdds": 34.2885,
+      "previousOdds": 15.79829,
+      "change": 18.490209999999998,
+      "distanceFrom50": 10.711500000000001
+    },
+    {
+      "espnId": "269",
+      "slug": "marquette-golden-eagles",
+      "displayName": "Marquette Golden Eagles",
+      "shortName": "Marquette",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
+      "currentOdds": 31.26011,
+      "previousOdds": 52.93178,
+      "change": -21.671670000000002,
+      "distanceFrom50": 13.739889999999999
+    },
+    {
+      "espnId": "194",
+      "slug": "ohio-state-buckeyes",
+      "displayName": "Ohio State Buckeyes",
+      "shortName": "Ohio State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+      "currentOdds": 30.68263,
+      "previousOdds": 86.62901,
+      "change": -55.94637999999999,
+      "distanceFrom50": 14.31737
+    },
+    {
+      "espnId": "96",
+      "slug": "kentucky-wildcats",
+      "displayName": "Kentucky Wildcats",
+      "shortName": "Kentucky",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+      "currentOdds": 59.3536,
+      "previousOdds": 47.81227,
+      "change": 11.541330000000002,
+      "distanceFrom50": 14.3536
+    },
+    {
+      "espnId": "25",
+      "slug": "california-golden-bears",
+      "displayName": "California Golden Bears",
+      "shortName": "California",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+      "currentOdds": 27.5459,
+      "previousOdds": 11.15215,
+      "change": 16.393749999999997,
+      "distanceFrom50": 17.4541
+    },
+    {
+      "espnId": "326",
+      "slug": "texas-state-bobcats",
+      "displayName": "Texas State Bobcats",
+      "shortName": "Texas St",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+      "currentOdds": 63.62636,
+      "previousOdds": 30.92607,
+      "change": 32.700289999999995,
+      "distanceFrom50": 18.62636
+    },
+    {
+      "espnId": "8",
+      "slug": "arkansas-razorbacks",
+      "displayName": "Arkansas Razorbacks",
+      "shortName": "Arkansas",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+      "currentOdds": 64.31054,
+      "previousOdds": 75.94441,
+      "change": -11.633870000000002,
+      "distanceFrom50": 19.310540000000003
     }
   ]
 }
