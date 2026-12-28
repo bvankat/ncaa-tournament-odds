@@ -10,7 +10,12 @@ type BubbleSidebarProps = {
   onTeamSelect: (slug: string) => void;
   variant?: 'pills' | 'list';
   teamSeedMap?: Map<string, number>;
+  /** Pills variant only: which groups to show (default: all four). */
+  sections?: BubbleSection[];
 };
+
+export type BubbleSection = 'byes' | 'opening' | 'firstOut' | 'nextOut';
+const ALL_SECTIONS: BubbleSection[] = ['byes', 'opening', 'firstOut', 'nextOut'];
 
 export function BubbleSidebar({
   lastByesList,
@@ -19,7 +24,8 @@ export function BubbleSidebar({
   nextFourOut,
   onTeamSelect,
   variant = 'pills',
-  teamSeedMap
+  teamSeedMap,
+  sections = ALL_SECTIONS
 }: BubbleSidebarProps) {
   // Helper to calculate average of numeric rankings
   const calculateAverage = (values: (number | string | null | undefined)[]): number | null => {
@@ -203,36 +209,44 @@ export function BubbleSidebar({
   return (
     <div className={spacing}>
       {/* Last Eight Byes */}
+      {sections.includes('byes') && (
       <div>
         <h3 className="text-sm font-semibold text-gray-900 mb-3 geist-mono uppercase">
           Last Eight Byes
         </h3>
         {renderTeamsPills(lastByesList, 'border-orange-200', 'bg-orange-50/25 hover:bg-orange-50')}
       </div>
+      )}
 
       {/* Opening Round */}
+      {sections.includes('opening') && (
       <div>
         <h3 className="text-sm font-semibold text-gray-900 mb-3 geist-mono uppercase">
           Opening Round
         </h3>
         {renderTeamsPills(openingRoundList, 'border-purple-200', 'bg-purple-50/25 hover:bg-purple-50')}
       </div>
+      )}
 
       {/* First Four Out */}
+      {sections.includes('firstOut') && (
       <div>
         <h3 className="text-sm font-semibold text-gray-900 mb-3 geist-mono uppercase">
           First Four Out
         </h3>
         {renderTeamsPills(firstFourOut, 'border-gray-200', 'hover:bg-gray-100')}
       </div>
+      )}
 
       {/* Next Four Out */}
+      {sections.includes('nextOut') && (
       <div>
         <h3 className="text-sm font-semibold text-gray-900 mb-3 geist-mono uppercase">
           Next Four Out
         </h3>
         {renderTeamsPills(nextFourOut, 'border-gray-200', 'hover:bg-gray-100')}
       </div>
+      )}
     </div>
   );
 }

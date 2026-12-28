@@ -219,25 +219,39 @@ export function LandingView({
         {showBubble && (
         <div className="max-w-screen-xl mx-auto px-6 lg:px-12 my-8 md:my-20">
 
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
-            <div className="md:col-span-4">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div className="lg:col-span-3">
               <h2 className="text-3xl font-extrabold text-gray-900 mb-2 ibm-plex-sans">On the Bubble</h2>
               <p className="text-gray-600 mb-6 text-sm text-balance">Tournament seed projections based on current team-sheet metrics.</p>
               <p className="text-gray-600 mb-3 text-sm"><a onClick={onBubbleWatch} className="underline cursor-pointer">Bubble Watch »</a></p>
               <p className="text-gray-600 mb-3 text-sm"><a onClick={onBracket} className="underline cursor-pointer">Projected bracket »</a></p>
               <p className="text-gray-600 mb-3 text-sm"><a onClick={onResumeCompare} className="underline cursor-pointer">Compare resumes »</a></p>
           </div>
-          <div className="md:col-span-8" id="bubble-projection">
+          <div className="lg:col-span-9" id="bubble-projection">
             <SectionGate id="landing.bubble" title="Bubble projection">
-              <BubbleSidebar
-                lastByesList={lastEightByesList}
-                openingRoundList={openingRoundAtLargeList}
-                firstFourOut={firstFourOut}
-                nextFourOut={nextFourOut}
-                onTeamSelect={onTeamSelect}
-                variant="list"
-                teamSeedMap={teamSeedMap}
-              />
+              <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_11rem] gap-6">
+                <div>
+                  <BubbleSidebar
+                    lastByesList={lastEightByesList}
+                    openingRoundList={openingRoundAtLargeList}
+                    firstFourOut={[]}
+                    nextFourOut={[]}
+                    onTeamSelect={onTeamSelect}
+                    variant="list"
+                    teamSeedMap={teamSeedMap}
+                  />
+                </div>
+                <div>
+                  <BubbleSidebar
+                    lastByesList={[]}
+                    openingRoundList={[]}
+                    firstFourOut={firstFourOut}
+                    nextFourOut={nextFourOut}
+                    onTeamSelect={onTeamSelect}
+                    sections={['firstOut', 'nextOut']}
+                  />
+                </div>
+              </div>
             </SectionGate>
           </div>
         </div>

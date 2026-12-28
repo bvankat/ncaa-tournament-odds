@@ -9,9 +9,14 @@ type OddsMoversProps = {
 };
 
 export function OddsMovers({ moversData, onTeamSelect }: OddsMoversProps) {
-  if (!moversData || (!moversData.biggestRisers.length && !moversData.biggestFallers.length)) {
+  if (!moversData) {
     return null;
   }
+
+  // Only show real moves: risers must have gained, fallers lost, at least 1 point
+  const MIN_MOVE = 1;
+  const risers = moversData.biggestRisers.filter(t => (t.change ?? 0) >= MIN_MOVE);
+  const fallers = moversData.biggestFallers.filter(t => (t.change ?? 0) <= -MIN_MOVE);
 
   // Sort bubble teams from highest to lowest odds
   const sortedBubbleTeams = moversData.bubbleTeams 
@@ -106,18 +111,24 @@ export function OddsMovers({ moversData, onTeamSelect }: OddsMoversProps) {
 
           {/* Right Column - Movers (Stacked) */}
           <div className="space-y-8" id="odds-movers">
+            <div id="biggest-movers">
+              <h2 className="text-3xl font-extrabold text-gray-900 mb-4 ibm-plex-sans">
+                Today's Biggest Movers
+              </h2>
+              {risers.length === 0 && fallers.length === 0 && (
+                <p className="text-gray-600 text-sm">No team's odds moved more than 1 point.</p>
+              )}
+            </div>
+
             {/* Biggest Risers */}
-            {moversData.biggestRisers.length > 0 && (
-              <div id="biggest-movers">
-                <h2 className="text-3xl font-extrabold text-gray-900 mb-4 ibm-plex-sans">
-                  Today's Biggest Movers
-                </h2>
+            {risers.length > 0 && (
+              <div>
                 <h3 className="text-lg font-medium mb-4 flex items-center gap-1 ibm-plex-sans">
                   <ArrowUp className="w-5 h-5 text-green-700" />
                   Highest Risers
                 </h3>
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-                  {moversData.biggestRisers.slice(0, 4).map((team) => {
+                  {risers.slice(0, 4).map((team) => {
                     const changeMagnitude = Math.abs(team.change ?? 0);
                     const hasChange = changeMagnitude >= 1;
                     const changeLabel = formatPercent(team.change ?? 0, {
@@ -154,14 +165,14 @@ export function OddsMovers({ moversData, onTeamSelect }: OddsMoversProps) {
             )}
 
             {/* Biggest Fallers */}
-            {moversData.biggestFallers.length > 0 && (
+            {fallers.length > 0 && (
               <div>
                 <h3 className="text-lg font-medium mb-4 flex items-center gap-1 ibm-plex-sans">
                   <ArrowDown className="w-5 h-5 text-red-700" />
                   Headed Down
                 </h3>
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-                  {moversData.biggestFallers.slice(0, 4).map((team) => {
+                  {fallers.slice(0, 4).map((team) => {
                     const changeMagnitude = Math.abs(team.change ?? 0);
                     const hasChange = changeMagnitude >= 1;
                     const changeLabel = formatPercent(Math.abs(team.change ?? 0), {
