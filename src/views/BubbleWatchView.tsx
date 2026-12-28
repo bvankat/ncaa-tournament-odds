@@ -27,12 +27,13 @@ export function BubbleWatchView({
   formatRelativeTime
 }: BubbleWatchViewProps) {
   // Calculate bracket projection for sidebar data
+  const projection = useMemo(() => calculateBracket(teams), [teams]);
   const {
     openingRoundAtLargeList,
     lastEightByesList,
     bubbleTeams,
     teamSeedMap
-  } = useMemo(() => calculateBracket(teams), [teams]);
+  } = projection;
 
   return (
     <div className="min-h-screen">
@@ -60,7 +61,7 @@ export function BubbleWatchView({
             {/* Tournament Dashboard */}
             <div>
               <SectionGate id="bubble.dashboard" title="Tournament dashboard">
-                <TournamentDashboard teams={teams} onTeamSelect={onTeamSelect} hideSections={['autobids', 'locks']} />
+                <TournamentDashboard teams={teams} projection={projection} onTeamSelect={onTeamSelect} hideSections={['autobids', 'locks']} />
               </SectionGate>
             </div>
 

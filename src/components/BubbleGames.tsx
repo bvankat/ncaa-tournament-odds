@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react';
 import type { Team, TeamSchedule, ScheduleGame } from '@/types/team';
+import { projectConferenceLeaders } from '@/lib/bracketProjection';
 
 type BubbleGamesProps = {
   teams: Team[];
@@ -18,29 +19,9 @@ type GameDisplay = {
 export function BubbleGames({ teams, allSchedules, onTeamSelect }: BubbleGamesProps) {
   // Get Safe for Now teams (70-90% odds) and Bubble teams (25-70% odds)
   const bubbleAndSafeTeams = useMemo(() => {
-    const conferenceLeaders = new Set<string>();
-    const conferenceGroups: Record<string, Team[]> = {};
-    
-    teams.forEach(team => {
-      const conf = team.conference || 'Unknown';
-      if (!conferenceGroups[conf]) {
-        conferenceGroups[conf] = [];
-      }
-      conferenceGroups[conf].push(team);
-    });
-
-    // Find conference leaders
-    Object.keys(conferenceGroups).forEach(conf => {
-      conferenceGroups[conf].sort((a, b) => {
-        const aPos = parseInt(a.confStandingsPosition?.match(/^\d+/)?.[0] || '999');
-        const bPos = parseInt(b.confStandingsPosition?.match(/^\d+/)?.[0] || '999');
-        return aPos - bPos;
-      });
-      const leader = conferenceGroups[conf][0];
-      if (leader) {
-        conferenceLeaders.add(leader.slug);
-      }
-    });
+    const conferenceLeaders = new Set(
+      Array.from(projectConferenceLeaders(teams).leaders.values()).map(t => t.slug)
+    );
 
     // Return teams with 25-90% odds that aren't conference leaders
     return teams.filter(t => 

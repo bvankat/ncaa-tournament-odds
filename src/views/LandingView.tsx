@@ -45,12 +45,13 @@ export function LandingView({
   onResumeCompare,
 }: LandingViewProps) {
   // Calculate bracket projection for bubble teams
+  const projection = useMemo(() => calculateBracket(teams), [teams]);
   const {
     lastEightByesList,
     openingRoundAtLargeList,
     bubbleTeams,
     teamSeedMap
-  } = useMemo(() => calculateBracket(teams), [teams]);
+  } = projection;
 
   const firstFourOut = bubbleTeams.slice(0, 4);
   const nextFourOut = bubbleTeams.slice(4, 8);
@@ -129,7 +130,7 @@ export function LandingView({
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-gray-900 ibm-plex-sans">Latest Rankings</h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">NET, Kenpom, Torvik, BPI, SOR, KPI, WAB — all in one place, added as each is released</p>
+                    <p className="text-sm text-gray-600 leading-relaxed">NET, Kenpom, Torvik, BPI, SOR, KPI, WAB — all in one place, updated daily</p>
                   </div>
                 </div>
               </button>
@@ -163,7 +164,7 @@ export function LandingView({
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-gray-900 ibm-plex-sans">Bubble Watch</h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">Who's safe and who's sweating on Selection Sunday</p>
+                    <p className="text-sm text-gray-600 leading-relaxed">Who's safe and who's sweating on Selection Sunday?</p>
                   </div>
                 </div>
               </button>
@@ -202,7 +203,7 @@ export function LandingView({
                 Bracket status based on the latest metrics. <a onClick={onBracket} className="underline cursor-pointer">Full projected bracket »</a>
               </p>
           <SectionGate id="landing.glance" title="Bracket status">
-            <TournamentDashboard teams={teams} onTeamSelect={onTeamSelect} />
+            <TournamentDashboard teams={teams} projection={projection} onTeamSelect={onTeamSelect} />
           </SectionGate>
           
           <div className="mt-4 flex gap-5 justify-start">

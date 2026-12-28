@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react';
 import type { Team } from '@/types/team';
 import { formatPercent } from '@/lib/utils';
-import { calculateBracket } from '@/lib/bracketProjection';
+import { calculateBracket, EARLY_LEADER_NOTE } from '@/lib/bracketProjection';
 import { TournamentDashboard } from '@/components/TournamentDashboard';
 import { UpdatesPill } from '@/components/UpdatesPill';
 import { SectionGate, ComingSoon } from '@/components/SectionGate';
@@ -57,7 +57,7 @@ export function ConferenceListView({ teams, onTeamSelect, lastUpdated, formatRel
 
   // Calculate bracket projection for seed assignments and bubble teams
   const bracketData = useMemo(() => calculateBracket(teams), [teams]);
-  const { teamSeedMap, trueSeedMap, bracketTeams, bubbleTeams } = bracketData;
+  const { teamSeedMap, trueSeedMap, bracketTeams, bubbleTeams, autoBidList, earlyConferences } = bracketData;
 
   // Multi-bid conferences grid data
   const multiBidGrid = useMemo(() => {
@@ -283,9 +283,9 @@ export function ConferenceListView({ teams, onTeamSelect, lastUpdated, formatRel
         <div className="space-y-12">
           {sortedConferences.map(conference => {
             const teams = conferenceGroups[conference];
-            const confirmedWinner = teams.find(t => t.autoBid === true);
-            const leader = confirmedWinner ?? teams[0];
-            const isConfirmedWinner = !!confirmedWinner;
+            const leader = autoBidList.find(t => t.conference === conference) ?? teams[0];
+            const isConfirmedWinner = leader?.autoBid === true;
+            const isEarly = earlyConferences.has(conference);
             const locks = teams.filter(t => (t.tournamentOdds ?? 0) > 90 && t.slug !== leader?.slug)
               .sort((a, b) => a.shortName.localeCompare(b.shortName));
             const likelyIn = teams.filter(t => (t.tournamentOdds ?? 0) > 70 && (t.tournamentOdds ?? 0) <= 90 && t.slug !== leader?.slug)
@@ -309,7 +309,9 @@ export function ConferenceListView({ teams, onTeamSelect, lastUpdated, formatRel
                     {leader && (
                       <div>
                         <h3 className="text-xs font-medium geist-mono text-gray-500 uppercase mb-2">
-                          {isConfirmedWinner ? 'Conf. winner (Auto-bid)' : 'Conf. leader (Auto-bid)'}
+                          {isConfirmedWinner ? 'Conf. winner (Auto-bid)' : isEarly ? (
+                            <span title={EARLY_LEADER_NOTE} className="cursor-help">Projected auto-bid*</span>
+                          ) : 'Conf. leader (Auto-bid)'}
                         </h3>
                         <button
                           onClick={() => onTeamSelect(leader.slug)}

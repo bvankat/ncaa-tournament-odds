@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 import type { Team } from '@/types/team';
-import { calculateBracket, getSeedDisplay, shouldAddSeparator, calculateCompositeRanking, calculateSelectionRanking, calculateSeedingRanking, getIntangibleBreakdown } from '@/lib/bracketProjection';
+import { calculateBracket, EARLY_LEADER_NOTE, getSeedDisplay, shouldAddSeparator, calculateCompositeRanking, calculateSelectionRanking, calculateSeedingRanking, getIntangibleBreakdown } from '@/lib/bracketProjection';
 import { BubbleSidebar } from '@/components/BubbleSidebar';
 import { UpdatesPill } from '@/components/UpdatesPill';
 import { SectionGate } from '@/components/SectionGate';
@@ -24,7 +24,8 @@ export function BracketView({ teams, onTeamSelect, lastUpdated, formatRelativeTi
     lastEightByes,
     openingRoundAtLargeList,
     lastEightByesList,
-    bubbleTeams
+    bubbleTeams,
+    earlyConferences
   } = useMemo(() => calculateBracket(teams), [teams]);
 
   // Helper to calculate average of numeric rankings
@@ -246,6 +247,9 @@ export function BracketView({ teams, onTeamSelect, lastUpdated, formatRelativeTi
           </div>
           {bracketTeams.some(t => t.autoBid) && (
             <p className="mt-3 text-xs text-gray-400 geist-mono">* Automatic bid — Conference tournament winner</p>
+          )}
+          {earlyConferences.size > 0 && (
+            <p className="mt-1 text-xs text-gray-400 geist-mono">{EARLY_LEADER_NOTE}</p>
           )}
           </div>
           </SectionGate>

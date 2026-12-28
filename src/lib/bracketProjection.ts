@@ -257,7 +257,78 @@ export type BracketProjection = {
   lastEightByesList: Team[];
   bubbleTeams: Team[];
   autoBidList: Team[];
+  /** Conferences still too early for standings to pick the projected auto-bid. */
+  earlyConferences: Set<string>;
 };
+
+/**
+ * A conference's standings leader is used as its projected auto-bid only once
+ * its teams average at least this many conference games. Before that, a 2-0
+ * start says little, so the projection uses the conference's best team by
+ * selection ranking instead.
+ */
+export const MIN_CONF_GAMES_FOR_STANDINGS = 4;
+
+/** Short UI note explaining how early-season projected auto-bids are picked. */
+export const EARLY_LEADER_NOTE =
+  'Early season: Projected auto-bid in each conference is the highest-rated team in the conference.';
+
+const confGamesPlayed = (team: Team): number => {
+  const match = team.confRecord?.match(/^(\d+)-(\d+)/);
+  return match ? Number(match[1]) + Number(match[2]) : 0;
+};
+
+/**
+ * Pick each conference's projected auto-bid:
+ * 1. a confirmed tournament winner (autoBid === true), else
+ * 2. the first-place team, once the conference has played enough games, else
+ * 3. the conference's best team by selection ranking.
+ */
+export function projectConferenceLeaders(teams: Team[]): {
+  leaders: Map<string, Team>;
+  earlyConferences: Set<string>;
+} {
+  const byConference = new Map<string, Team[]>();
+  teams.forEach(team => {
+    if (!team.conference) return;
+    const group = byConference.get(team.conference) ?? [];
+    group.push(team);
+    byConference.set(team.conference, group);
+  });
+
+  const leaders = new Map<string, Team>();
+  const earlyConferences = new Set<string>();
+  const bySelection = (a: Team, b: Team) =>
+    calculateSelectionRanking(a) - calculateSelectionRanking(b);
+
+  byConference.forEach((confTeams, conf) => {
+    const confirmed = confTeams.find(t => t.autoBid === true);
+    if (confirmed) {
+      leaders.set(conf, confirmed);
+      return;
+    }
+
+    const avgGames =
+      confTeams.reduce((sum, t) => sum + confGamesPlayed(t), 0) / confTeams.length;
+
+    if (avgGames >= MIN_CONF_GAMES_FOR_STANDINGS) {
+      const firstPlace = confTeams
+        .filter(t => t.confStandingsPosition?.toLowerCase().includes('1st'))
+        .sort(bySelection)[0];
+      if (firstPlace) {
+        leaders.set(conf, firstPlace);
+        return;
+      }
+    } else {
+      earlyConferences.add(conf);
+    }
+
+    const best = [...confTeams].sort(bySelection)[0];
+    if (best) leaders.set(conf, best);
+  });
+
+  return { leaders, earlyConferences };
+}
 
 /** At-large bids in the 76-team field (76 total - 32 automatic qualifiers). */
 const AT_LARGE_COUNT = 44;
@@ -273,48 +344,7 @@ const LAST_BYES_COUNT = 8;
  * Returns 76-team bracket (32 auto-bids + 44 at-large) with seed assignments
  */
 export function calculateBracket(teams: Team[]): BracketProjection {
-  // Step 1: Collect confirmed auto-bid winners (autoBid === true from data)
-  const conferenceLeaders = new Map<string, Team>();
-
-  teams.forEach(team => {
-    if (team.autoBid === true && team.conference) {
-      if (!conferenceLeaders.has(team.conference)) {
-        conferenceLeaders.set(team.conference, team);
-      }
-    }
-  });
-
-  // Step 2: For conferences without a confirmed auto-bid, fall back to standings leader
-  teams.forEach(team => {
-    if (!team.conference || !team.confStandingsPosition) return;
-    if (conferenceLeaders.has(team.conference)) return; // already have a confirmed winner
-
-    const isFirstPlace = team.confStandingsPosition.toLowerCase().includes('1st');
-    if (!isFirstPlace) return;
-
-    const existing = conferenceLeaders.get(team.conference);
-    if (!existing || calculateSelectionRanking(team) < calculateSelectionRanking(existing)) {
-      conferenceLeaders.set(team.conference, team);
-    }
-  });
-
-  // Step 3: Early in the season, before any standings are posted, project each
-  // conference's auto bid as its best team by selection ranking. Without this,
-  // conferences with neither a confirmed winner nor standings data contribute
-  // no automatic qualifier, starving the Opening Round / low-seed lines that
-  // assume a full 32-team auto-bid side.
-  const conferences = new Set(teams.map(t => t.conference).filter((c): c is string => !!c));
-  conferences.forEach(conf => {
-    if (conferenceLeaders.has(conf)) return;
-
-    const best = teams
-      .filter(team => team.conference === conf)
-      .sort((a, b) => calculateSelectionRanking(a) - calculateSelectionRanking(b))[0];
-
-    if (best) {
-      conferenceLeaders.set(conf, best);
-    }
-  });
+  const { leaders: conferenceLeaders, earlyConferences } = projectConferenceLeaders(teams);
 
   const autoBidList = Array.from(conferenceLeaders.values());
   const autoBidTeams = new Set(autoBidList.map(t => t.espnId || t.slug));
@@ -431,7 +461,8 @@ export function calculateBracket(teams: Team[]): BracketProjection {
     lastFourInList,
     lastEightByesList,
     bubbleTeams,
-    autoBidList
+    autoBidList,
+    earlyConferences
   };
 }
 

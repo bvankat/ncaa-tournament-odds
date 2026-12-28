@@ -1,68 +1,47 @@
 import React from 'react';
 import type { Team } from '@/types/team';
+import type { BracketProjection } from '@/lib/bracketProjection';
 import { TOURNAMENT_STATUS_THRESHOLDS } from '@/lib/utils';
 
 type TournamentDashboardProps = {
   teams: Team[];
+  projection: BracketProjection;
   onTeamSelect?: (slug: string) => void;
   hideSections?: Array<'autobids' | 'locks'>;
 };
 
-export function TournamentDashboard({ teams, onTeamSelect, hideSections = [] }: TournamentDashboardProps) {
-  // Get all conference leaders (one per conference)
-  const conferenceLeaders = new Set<string>();
-  const conferenceGroups: Record<string, Team[]> = {};
-  
-  teams.forEach(team => {
-    const conf = team.conference || 'Unknown';
-    if (!conferenceGroups[conf]) {
-      conferenceGroups[conf] = [];
-    }
-    conferenceGroups[conf].push(team);
-  });
+export function TournamentDashboard({ teams, projection, onTeamSelect, hideSections = [] }: TournamentDashboardProps) {
+  const teamId = (t: Team) => t.espnId || t.slug;
 
-  // Sort teams within each conference by confStandingsPosition to find leaders
-  Object.keys(conferenceGroups).forEach(conf => {
-    // Prefer a confirmed auto-bid winner; fall back to standings leader
-    const confirmedWinner = conferenceGroups[conf].find(t => t.autoBid === true);
-    if (confirmedWinner) {
-      conferenceLeaders.add(confirmedWinner.slug);
-      return;
-    }
-    conferenceGroups[conf].sort((a, b) => {
-      const aPos = parseInt(a.confStandingsPosition?.match(/^\d+/)?.[0] || '999');
-      const bPos = parseInt(b.confStandingsPosition?.match(/^\d+/)?.[0] || '999');
-      return aPos - bPos;
-    });
-    const leader = conferenceGroups[conf][0];
-    if (leader) {
-      conferenceLeaders.add(leader.slug);
-    }
-  });
+  // Use the bracket projection's auto-bids so this view matches the full bracket
+  const conferenceLeaders = projection.autoBidTeams;
+  const isLeader = (t: Team) => conferenceLeaders.has(teamId(t));
 
-  const autobids = Object.keys(conferenceGroups).length;
-  
-  // Get conference leaders sorted alphabetically
-  const autobidTeams = teams
-    .filter(t => conferenceLeaders.has(t.slug))
+  const autobids = projection.autoBidList.length;
+
+  const autobidTeams = [...projection.autoBidList]
     .sort((a, b) => a.shortName.localeCompare(b.shortName));
-  
+
   const locksTeams = teams
-    .filter(t => (t.tournamentOdds ?? 0) > TOURNAMENT_STATUS_THRESHOLDS.LOCK && !conferenceLeaders.has(t.slug))
+    .filter(t => (t.tournamentOdds ?? 0) > TOURNAMENT_STATUS_THRESHOLDS.LOCK && !isLeader(t))
     .sort((a, b) => a.shortName.localeCompare(b.shortName));
-  
+
   const likelyInTeams = teams
-    .filter(t => (t.tournamentOdds ?? 0) > TOURNAMENT_STATUS_THRESHOLDS.SAFE && (t.tournamentOdds ?? 0) <= TOURNAMENT_STATUS_THRESHOLDS.LOCK && !conferenceLeaders.has(t.slug))
+    .filter(t => (t.tournamentOdds ?? 0) > TOURNAMENT_STATUS_THRESHOLDS.SAFE && (t.tournamentOdds ?? 0) <= TOURNAMENT_STATUS_THRESHOLDS.LOCK && !isLeader(t))
     .sort((a, b) => (b.tournamentOdds ?? 0) - (a.tournamentOdds ?? 0));
-  
+
   const bubbleTeams = teams
-    .filter(t => (t.tournamentOdds ?? 0) > TOURNAMENT_STATUS_THRESHOLDS.BUBBLE && (t.tournamentOdds ?? 0) <= TOURNAMENT_STATUS_THRESHOLDS.SAFE && !conferenceLeaders.has(t.slug))
+    .filter(t => (t.tournamentOdds ?? 0) > TOURNAMENT_STATUS_THRESHOLDS.BUBBLE && (t.tournamentOdds ?? 0) <= TOURNAMENT_STATUS_THRESHOLDS.SAFE && !isLeader(t))
     .sort((a, b) => (b.tournamentOdds ?? 0) - (a.tournamentOdds ?? 0));
-  
+
   const locks = locksTeams.length;
   const likelyIn = likelyInTeams.length;
   const bubble = bubbleTeams.length;
-  const spotsAvailable = 76 - autobids - locks - likelyIn;
+
+  // Odds buckets aren't seat-constrained, so count bubble teams in the
+  // projected (seat-constrained) field rather than subtracting from 76.
+  const projectedField = new Set(projection.bracketTeams.map(teamId));
+  const bubbleInField = bubbleTeams.filter(t => projectedField.has(teamId(t))).length;
 
   const hideAutobids = hideSections.includes('autobids');
   const hideLocks = hideSections.includes('locks');
@@ -177,7 +156,7 @@ export function TournamentDashboard({ teams, onTeamSelect, hideSections = [] }: 
             {bubble}
           </div>
           <div className="text-xs text-gray-500 geist-mono mb-4">
-            {bubble} teams for {spotsAvailable} spots
+            {bubbleInField} of {bubble} in the projected field
           </div>
           <div className="flex flex-wrap gap-2">
             {bubbleTeams.map(team => (
