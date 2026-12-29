@@ -111,22 +111,18 @@ export function OddsMovers({ moversData, onTeamSelect }: OddsMoversProps) {
 
           {/* Right Column - Movers (Stacked) */}
           <div className="space-y-8" id="odds-movers">
-            <div id="biggest-movers">
-              <h2 className="text-3xl font-extrabold text-gray-900 mb-4 ibm-plex-sans">
-                Today's Biggest Movers
-              </h2>
-              {risers.length === 0 && fallers.length === 0 && (
-                <p className="text-gray-600 text-sm">No team's odds moved more than 1 point.</p>
-              )}
-            </div>
-
             {/* Biggest Risers */}
-            {risers.length > 0 && (
-              <div>
+              <div id="biggest-movers">
+                <h2 className="text-3xl font-extrabold text-gray-900 mb-4 ibm-plex-sans">
+                  Today's Biggest Movers
+                </h2>
                 <h3 className="text-lg font-medium mb-4 flex items-center gap-1 ibm-plex-sans">
                   <ArrowUp className="w-5 h-5 text-green-700" />
                   Highest Risers
                 </h3>
+                {risers.length === 0 ? (
+                  <p className="text-gray-500 text-sm">No team's odds moved more than 1 point.</p>
+                ) : (
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                   {risers.slice(0, 4).map((team) => {
                     const changeMagnitude = Math.abs(team.change ?? 0);
@@ -161,16 +157,18 @@ export function OddsMovers({ moversData, onTeamSelect }: OddsMoversProps) {
                     );
                   })}
                 </div>
+                )}
               </div>
-            )}
 
             {/* Biggest Fallers */}
-            {fallers.length > 0 && (
               <div>
                 <h3 className="text-lg font-medium mb-4 flex items-center gap-1 ibm-plex-sans">
                   <ArrowDown className="w-5 h-5 text-red-700" />
                   Headed Down
                 </h3>
+                {fallers.length === 0 ? (
+                  <p className="text-gray-500 text-sm">No team's odds moved more than 1 point.</p>
+                ) : (
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                   {fallers.slice(0, 4).map((team) => {
                     const changeMagnitude = Math.abs(team.change ?? 0);
@@ -205,8 +203,8 @@ export function OddsMovers({ moversData, onTeamSelect }: OddsMoversProps) {
                     );
                   })}
                 </div>
+                )}
               </div>
-            )}
           </div>
         </div>
       </div>
